@@ -1,0 +1,251 @@
+{
+  "nav": {
+    "company": "Company",
+    "products": "Products",
+    "solutions": "Solutions",
+    "faq": "FAQ",
+    "contact": "Consultation"
+  },
+  "home": {
+    "hero": {
+      "badge": "🌿 Eco-Friendly Pest Control",
+      "title": "Protecting Nature,\nProtecting Agriculture",
+      "subtitle": "Without chemical killing, with Swiss frequency technology,\nwe design farming environments where humans and nature coexist",
+      "cta_primary": "Get a Consultation",
+      "cta_secondary": "View Products"
+    },
+    "features": {
+      "title": "OhooBio's Core Values",
+      "subtitle": "A non-chemical pest control philosophy that respects nature",
+      "card1": {
+        "title": "Swiss Frequency Technology",
+        "desc": "A non-chemical principle that acts directly on the animal nervous system without odor or toxicity. Field-verified in Germany and Switzerland."
+      },
+      "card2": {
+        "title": "100% Non-Toxic Safety",
+        "desc": "0% soil and water pollution. Safe to use even in environments with children, pets, and livestock."
+      },
+      "card3": {
+        "title": "Ecosystem Coexistence",
+        "desc": "We block access without killing wildlife. An eco-friendly solution that respects the order of the ecosystem."
+      }
+    },
+    "products": {
+      "title": "OhooBio Product Lineup",
+      "subtitle": "From pest control to soil restoration, solutions for every environment",
+      "detail": "Learn More"
+    },
+    "media": {
+      "title": "OhooBio in the News",
+      "subtitle": "Proven eco-friendly pest control technology"
+    },
+    "channels": {
+      "title": "Official Sales Channels",
+      "subtitle": "Find us on your nearest channel",
+      "visit": "Visit"
+    },
+    "cta": {
+      "title": "Custom Solution Consultation",
+      "subtitle": "We propose the optimal pest control solution for your farming environment"
+    }
+  },
+  "contactForm": {
+    "name": "Name",
+    "namePlaceholder": "Enter your name",
+    "phone": "Contact",
+    "phonePlaceholder": "010-0000-0000",
+    "area": "Farmland Area",
+    "areaOptions": {
+      "select": "Please select",
+      "o1": "Under 100 pyeong",
+      "o2": "100–500 pyeong",
+      "o3": "500–1,000 pyeong",
+      "o4": "1,000–3,000 pyeong",
+      "o5": "Over 3,000 pyeong",
+      "o6": "N/A (home/business)"
+    },
+    "damage": "Main Damage Type (multiple choice)",
+    "damageOptions": {
+      "d1": "Water deer / wild boar",
+      "d2": "Moles / rodents",
+      "d3": "Snakes",
+      "d4": "Birds (magpies, pheasants, etc.)",
+      "d5": "Soil degradation",
+      "d6": "Other"
+    },
+    "message": "Message",
+    "messagePlaceholder": "Enter any additional details (optional)",
+    "submit": "Request Consultation",
+    "submitting": "Sending...",
+    "success": "Your consultation request has been received. We will contact you shortly.",
+    "error": "Failed to send. Please try again later or contact us by phone.",
+    "required": "Please fill in the required fields."
+  },
+  "company": {
+    "hero": {
+      "title": "Designing a future where nature and humans coexist",
+      "subtitle": "OhooBio — Eco-Friendly Technology Company"
+    },
+    "philosophy": {
+      "title": "Greeting & Philosophy",
+      "quote": "OhooBio is an eco-friendly technology company that respects the order of the ecosystem without destroying nature. Instead of chemical killing, we design healthy farming environments where humans and wildlife coexist peacefully through Swiss frequency technology and microbial restoration solutions.",
+      "values": {
+        "title": "Core Values",
+        "v1": "Eco-Friendly",
+        "v2": "Frequency Technology",
+        "v3": "Swiss Technology",
+        "v4": "Ecosystem Coexistence"
+      }
+    },
+    "info": {
+      "title": "Company Information",
+      "established": "Established",
+      "establishedValue": "October 26, 2022",
+      "businessNumber": "Business Reg. No.",
+      "address": "Address",
+      "phone": "Phone",
+      "email": "Email"
+    },
+    "mission": {
+      "title": "Mission · Vision",
+      "missionLabel": "Mission",
+      "mission": "Revive the soil, defend the crops, preserve the ecosystem",
+      "visionLabel": "Vision",
+      "vision": "By 2030, No. 1 in Korea's eco-friendly pest control market"
+    },
+    "social": {
+      "title": "Social Channels",
+      "subtitle": "Follow OhooBio for the latest news",
+      "visit": "Visit"
+    }
+  },
+  "products": {
+    "hero": {
+      "title": "OhooBio Products",
+      "subtitle": "Discover eco-friendly solutions across our pest control and agricultural material lines"
+    },
+    "filter": {
+      "all": "All",
+      "control": "Pest Control",
+      "material": "Agricultural Materials"
+    },
+    "card": {
+      "category": "Category",
+      "control": "Pest Control",
+      "material": "Agricultural Materials",
+      "target": "Target",
+      "usage": "Usage",
+      "volume": "Volume",
+      "buy": "Buy Now"
+    },
+    "warning": {
+      "title": "Mixing Caution",
+      "text": "Health-P and the Ostoper series cannot be mixed. Use each separately, and contact us if you have any questions."
+    },
+    "placeholder": "Image coming soon"
+  },
+  "solutions": {
+    "hero": {
+      "title": "OhooBio Solutions",
+      "subtitle": "A systematic 4-step custom solution, from environmental diagnosis to effect monitoring"
+    },
+    "process": {
+      "title": "Solution Process",
+      "subtitle": "A systematic 4-step approach",
+      "step": "STEP",
+      "s1": {
+        "title": "Environmental Diagnosis",
+        "desc": "We identify the affected crops and wildlife paths and patterns. Tailored responses for water deer, wild boar, moles, snakes, and birds are key."
+      },
+      "s2": {
+        "title": "Custom Prescription",
+        "desc": "We propose the optimal product combination and dosage based on farm size, damage type, and crops grown."
+      },
+      "s3": {
+        "title": "Solution Application",
+        "desc": "After uniform application across the entire field, we focus on wildlife paths. Spreading up to 15–30cm beyond the boundary maximizes effectiveness."
+      },
+      "s4": {
+        "title": "Effect Monitoring",
+        "desc": "We verify sustainable coexistence and advise on re-application timing and methods. Immediate re-application is recommended after soil loss."
+      }
+    },
+    "targets": {
+      "title": "Optimized for these environments",
+      "t1": "Open-field farms",
+      "t2": "Orchards (figs, peppers, etc.)",
+      "t3": "Weekend farms / gardens",
+      "t4": "Wildlife-prone areas"
+    },
+    "cases": {
+      "title": "Real Farm Case Studies",
+      "subtitle": "Proven field results",
+      "region": "Region",
+      "crop": "Crop",
+      "problem": "Problem",
+      "product": "Product",
+      "result": "Result",
+      "disclaimer": "* The above cases are based on real user experiences, and results may vary depending on the environment."
+    },
+    "cta": {
+      "title": "Request a Custom Solution Consultation",
+      "subtitle": "An expert will analyze your farmland and propose the optimal prescription",
+      "button": "Request Now",
+      "price": "Prices vary by area and product combination. Individual guidance is provided after consultation."
+    }
+  },
+  "faq": {
+    "hero": {
+      "title": "Frequently Asked Questions",
+      "subtitle": "Find answers to your questions about OhooBio products"
+    },
+    "items": [
+      {
+        "question": "Is it safe to spray on crops?",
+        "answer": "Yes. It is made of 100% non-toxic eco-friendly ingredients and has no effect on crop growth."
+      },
+      {
+        "question": "Where should I spray for the best results?",
+        "answer": "It is most effective to spread it evenly across the entire field, not just the edges, and to focus on wildlife paths. Spreading up to 15–30cm beyond the boundary maximizes the effect."
+      },
+      {
+        "question": "What is the difference between products?",
+        "answer": "The Ostoper series differs in concentration/dosage (Ostoper 1g per 3.3㎡, Ostoper-F 2g per 3.3㎡), while the Health line differs by purpose (Health-B: soil restoration, Health-P: plant growth)."
+      },
+      {
+        "question": "Are the frequency/ingredients harmless to the human body?",
+        "answer": "With a non-toxic design that considers the ecosystem, it is safe for humans and pets. The chance of soil or water pollution is 0%. However, please wear a mask, gloves, and goggles when spraying."
+      },
+      {
+        "question": "There is no smell — can animals still sense it?",
+        "answer": "Yes, it definitely works. OhooBio's wildlife repellents use frequency waves that stimulate the animal's entire nervous system, not its nose (except Baemstop). It is the same principle by which animals instinctively feel fear before an earthquake. Even though humans cannot smell it, it acts powerfully on wildlife's survival instincts."
+      },
+      {
+        "question": "Does the effect last even with heavy rain?",
+        "answer": "Yes — in fact, the effect is amplified by rain. Physical waves travel better through moisture. German field experts also highly valued that the repellent effect is maintained even after heavy rain. However, re-application is needed if soil loss is severe."
+      },
+      {
+        "question": "Can I just spray the boundary line?",
+        "answer": "You must spread it evenly across the entire field. Spraying only the edges or boundary line is ineffective. The waves must spread uniformly throughout the soil to form a defensive barrier. Additionally spreading up to 15–30cm beyond the boundary maximizes the effect."
+      },
+      {
+        "question": "Is it harmful to pets or livestock?",
+        "answer": "You can use it with peace of mind. As an eco-friendly repellent made from naturally derived ingredients, it does not harm pets or livestock. The chance of soil or water pollution is 0%. However, please wear a mask, gloves, and goggles when spraying."
+      }
+    ],
+    "cta": {
+      "title": "Have more questions?",
+      "button": "Contact Us",
+      "phone": "+82-31-671-9442"
+    }
+  },
+  "footer": {
+    "slogan": "Protecting Nature, Protecting Agriculture",
+    "quickLinks": "Quick Links",
+    "channels": "Sales Channels",
+    "companyInfo": "Company Info",
+    "established": "Established",
+    "businessNumber": "Business Reg. No.",
+    "copyright": "© 2024 OhooBio. All rights reserved."
+  }
+}
